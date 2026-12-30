@@ -8630,5 +8630,12 @@
     "repo": "denissamoylovla/colorchoice",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+    {
+    "name": "Midnight-Gold",
+    "author": "Kishan S Mohan",
+    "repo": "kishansgit-1/Midnight-Gold",
+    "screenshot": "Screenshots/dark.png",
+    "modes": ["dark", "light"]
   }
 ]
